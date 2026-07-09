@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container{
+            width: 400px;
+            /* border: 2px solid red; */
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            justify-content: center;
+            padding: 10px;
+            box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+        }
+        img{
+            width: 250px;
+            height: 300px;
+        }
+        .btn{
+            display: flex;
+            gap: 20px;
+        }
+        button{
+            font-size:xx-large;
+            width: 100px;
+        }
+        button:hover{
+            cursor: pointer;
+            background-color: antiquewhite;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUN8wwSHRl7b_4rsHayInVYYlbCrIi-OJZvPHNklKVeg&s=10" alt="">
+        <h3>King Khan</h3>
+        <div class="btn">
+            <button id="likeBtn">👍</button>
+            <h3>Count:<span id="likeCount"> 0</span></h3>
+        </div>
+        <div class="btn">
+            <button id="dislikeBtn">👎</button>
+            <h3>Count:<span id="dislikeCount"> 0</span></h3>
+        </div>
+    </div>
+</body>
+</html>
+<script>
+    var likeBtn = document.getElementById("likeBtn");
+    // console.log(likeBtn);
+    var likecount = 0;
+    likeBtn.addEventListener("click", function(){
+        // alert("You liked this post");
+        likecount++;
+        var likes = document.getElementById("likeCount");
+        likes.innerHTML = likecount;
+    });
+    
+    var dislikeBtn = document.getElementById("dislikeBtn");
+    var dislikecount = 0;
+    dislikeBtn.addEventListener("click", function(){
+        dislikecount++;
+        var dislikes = document.getElementById("dislikeCount");
+        dislikes.innerHTML = dislikecount;
+    });
+</script>
